@@ -13,6 +13,7 @@ Materials are organized by course. Topics and files will be added and updated as
 -   **Discrete Mathematics** --- logic, proof techniques, sets, relations, counting, recurrence relations, and graph theory.
 -   **Graph Theory** --- graph representations, connectivity, paths and cycles, trees, planarity, graph coloring, matching, and network flow.
 -   **Probability and Statistics** --- probability theory, random variables, probability distributions, expectation, variance, descriptive statistics, and statistical inference.
+-   **Numerical Computation** --- error analysis, root-finding methods, linear systems, interpolation, curve fitting, numerical differentiation and integration, and ordinary differential equations.
 
 ## How to Use These Notes
 

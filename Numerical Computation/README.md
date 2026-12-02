@@ -30,7 +30,7 @@ Below is a navigation guide to access the materials available in this repository
 └── README.md
 ```
 
-## 📖 Primary & Supporting References
+## Primary & Supporting References
 
 The materials in this repository refer to standard Numerical Computation textbooks:
 
